@@ -1,0 +1,60 @@
+### Gradle / Java ###
+.gradle/
+build/
+out/
+bin/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+!**/src/main/**/out/
+!**/src/test/**/out/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+.kotlin/
+*.class
+
+### IntelliJ IDEA ###
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+
+### Python ###
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+### Editors ###
+.vscode/
+*.swp
+*~
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+### OS ###
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+### Advent of Code puzzle inputs ###
+# AoC asks that inputs not be published; uncomment to stop committing them.
+# **/puzzle-input.txt
+# **/input.txt
